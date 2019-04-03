@@ -1,0 +1,1 @@
+Serial.begin (9600); // open a serial port
